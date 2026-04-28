@@ -19,7 +19,7 @@
 }
 
 .hero-badge {
-  background-color: rgba(11, 31, 59, 0.6);
+  background: rgba(212, 175, 55, 0.15); 
   backdrop-filter: blur(12px);
   display: inline-block;
   border: 1px solid #d4af37;
@@ -29,6 +29,7 @@
   padding: 0.4rem 1rem;
   border-radius: 20px;
   margin-bottom: 1.5rem;
+  font-weight: 700;
 }
 
 .hero-content h1 {

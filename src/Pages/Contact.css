@@ -1,0 +1,242 @@
+.contact-page {
+  min-height: 100vh;
+}
+
+/* Hero */
+.contact-hero {
+  min-height: 55vh;
+  background: linear-gradient(135deg, #0b1f3b 0%, #0f4c81 60%, #1a3a5c 100%);
+  background-size: 400% 400%;
+  animation: morphGradient 8s ease infinite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 8rem 4rem 5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-hero::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(ellipse at center,
+    rgba(212, 175, 55, 0.08) 0%,
+    rgba(15, 76, 129, 0.15) 40%,
+    transparent 70%);
+  animation: rotateBg 12s linear infinite;
+}
+
+@keyframes morphGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes rotateBg {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.contact-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 650px;
+}
+
+.contact-badge {
+  display: inline-block;
+  border: 1px solid #d4af37;
+  color: #d4af37;
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  margin-bottom: 1.5rem;
+}
+
+.contact-hero-content h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.contact-hero-content p {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.7;
+}
+
+/* Org Card */
+.contact-org {
+  background: #ffffff;
+  padding: 3rem 6rem;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.org-card {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  background: #f8f9fb;
+  border: 1px solid #e8e8e8;
+  border-left: 4px solid #d4af37;
+  border-radius: 12px;
+  padding: 2rem;
+}
+
+.org-icon {
+  font-size: 2.5rem;
+  flex-shrink: 0;
+}
+
+.org-card h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0b1f3b;
+  margin-bottom: 0.5rem;
+}
+
+.org-card p {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Team Section */
+.team-section {
+  background: #f8f9fb;
+  padding: 5rem 6rem;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.8rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Team Card */
+.team-card {
+  background: #ffffff;
+  border: 1px solid #e8e8e8;
+  border-radius: 16px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.team-card:hover {
+  border-color: #d4af37;
+  box-shadow: 0 12px 35px rgba(212, 175, 55, 0.12);
+  transform: translateY(-5px);
+}
+
+/* Avatar */
+.avatar-wrap {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 0.8rem;
+  border: 3px solid transparent;
+  transition: border-color 0.3s ease;
+}
+
+.avatar-wrap.male {
+  border-color: rgba(15, 76, 129, 0.3);
+}
+
+.avatar-wrap.female {
+  border-color: rgba(139, 74, 139, 0.3);
+}
+
+.team-card:hover .avatar-wrap {
+  border-color: #d4af37;
+}
+
+.avatar-svg {
+  width: 100%;
+  height: 100%;
+}
+
+.team-card h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0b1f3b;
+  margin-top: 0.3rem;
+}
+
+.team-role {
+  font-size: 0.82rem;
+  color: #0f4c81;
+  font-weight: 600;
+}
+
+.team-org {
+  font-size: 0.75rem;
+  color: #999;
+  font-style: italic;
+  margin-bottom: 0.8rem;
+}
+
+.team-socials {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 0.4rem;
+}
+
+.social-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid #e8e8e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  color: #888;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.social-btn:hover {
+  border-color: #d4af37;
+  color: #d4af37;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-hero {
+    padding: 7rem 1.5rem 4rem;
+  }
+
+  .contact-hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .contact-org {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .org-card {
+    flex-direction: column;
+  }
+
+  .team-section {
+    padding: 4rem 1.5rem;
+  }
+}
