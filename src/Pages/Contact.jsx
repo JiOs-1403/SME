@@ -3,28 +3,28 @@ import "./Contact.css";
 const team = [
   {
     name: "JiØs",
-    role: "Lead Developer",
+    role: "Product Designer",
     org: "Smart System Research Lab",
     gender: "male",
     initials: "JØ",
   },
   {
     name: "Bankey",
-    role: "Systems Analyst",
+    role: "Frontend Developer",
     org: "Smart System Research Lab",
     gender: "male",
     initials: "BK",
   },
   {
     name: "Faith",
-    role: "UI/UX Designer",
+    role: "Backend Developer",
     org: "Smart System Research Lab",
     gender: "male",
     initials: "FT",
   },
   {
     name: "Bunmi",
-    role: "Product Manager",
+    role: "Lead Developer",
     org: "Smart System Research Lab",
     gender: "female",
     initials: "BM",
